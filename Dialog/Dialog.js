@@ -6,7 +6,7 @@ class Dialog {
 
         this.dialogOut.className = 'dialog-out'
         this.dialogIn.className = 'dialog-in'
-        this.styleStr = `.dialog-out {width: 100vw;height: 100vh;position: fixed;top: 0px;left: 0px;background-color: #00000055;display: flex;justify-content: center;align-items: center; }.dialog-in { max-width: 90vw;max-height: 90vh;background-color: white;} /* on */.dialog-on{transition: 0.3s;opacity: 1;pointer-events: initial;}.dialog-on .dialog-in{transition: 0.3s;translate: 0 0px;}/* off */.dialog-off{transition: 0.3s;opacity: 0;pointer-events: none;}.dialog-off .dialog-in{transition: 0.3s;translate: 0 -50px;}`
+        this.styleStr = `.dialog-out {width: 100vw;height: 100vh;position: fixed;top: 0px;left: 0px;background-color: #00000055;display: flex;justify-content: center;align-items: center; }.dialog-in { max-width: 90%;max-height: 90%;background-color: white;} /* on */.dialog-on{transition: 0.3s;opacity: 1;pointer-events: initial;}.dialog-on .dialog-in{transition: 0.3s;translate: 0 0px;}/* off */.dialog-off{transition: 0.3s;opacity: 0;pointer-events: none;}.dialog-off .dialog-in{transition: 0.3s;translate: 0 -50px;}`
 
         this.off()
 
